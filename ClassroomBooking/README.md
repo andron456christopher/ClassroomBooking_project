@@ -24,10 +24,6 @@ This project demonstrates how to connect a Java application with a PostgreSQL da
 
 ---
 
-## 📂 Project Structure
-
-
----
 
 ## 🔗 Database Connection
 
@@ -63,3 +59,4 @@ The `TestDB` class:
 
 ```java
 jdbc:postgresql://localhost:5432/your_database_name
+
